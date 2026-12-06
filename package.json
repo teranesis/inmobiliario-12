@@ -4,7 +4,7 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "node scripts/build.mjs",
     "start": "next start",
     "db:migrate": "prisma migrate dev",
     "db:studio": "prisma studio",
@@ -14,7 +14,8 @@
     "cf:tools": "npm install --no-save @opennextjs/cloudflare@1.20.20 wrangler@^4.148.0",
     "cf:build": "opennextjs-cloudflare build",
     "cf:deploy": "opennextjs-cloudflare deploy",
-    "cf:migrate": "wrangler d1 migrations apply DB --remote"
+    "cf:migrate": "wrangler d1 migrations apply DB --remote",
+    "build:next": "next build"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",
