@@ -12,7 +12,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "portal-inmobiliario"
+      "service": "inmobiliario-12"
     }
   ],
   "observability": {
